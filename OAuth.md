@@ -11,3 +11,13 @@ use WowApi\Auth\WowOAuth;
 
 $oauth = new WowOAuth('your mashery api key', 'your secret key', 'https://example.com/return.php');
 ```
+
+### Full Example
+
+```php
+use WowApi\Auth\WowOAuth;
+use WowApi\Exceptions\OAuthException;
+use WowApi\Util\Helper;
+
+$oauth = new WowOAuth('your mashery api key', 'your secret key', 'https://example.com/return.php');
+```
