@@ -1,6 +1,6 @@
 # PHP WoW API SDK
 
-### Main Features
+## Main Features
 
 * Services work with all applicable APIs (https://dev.battle.net/io-docs)
     * Achievement
