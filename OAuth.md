@@ -24,3 +24,5 @@ try {
     echo $ex->getError();
 }
 ```
+
+For a full OAuth example, check out the [Examples](https://github.com/chrisob120/wowsdk-php/wiki/Examples) page.
