@@ -14,7 +14,7 @@ use WowApi\Util\Helper;
 $oauth = new WowOAuth('your mashery api key', 'your secret key', 'https://example.com/return.php');
 ```
 
-If the authentication process was successful, it will redirect the user back to your return URL with a code appended to the end of it.
+If the authentication process was successful, it will redirect the user back to your return URL with a code appended to the end of it. This code will allow the the application to then receive the OAuth token.
 
 ```php
 try {
