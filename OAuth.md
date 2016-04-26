@@ -8,16 +8,14 @@ In order to utilize OAuth with the WoW SDK, you will need to provide three diffe
 
 ```php
 use WowApi\Auth\WowOAuth;
-
-$oauth = new WowOAuth('your mashery api key', 'your secret key', 'https://example.com/return.php');
-```
-
-### Full Example
-
-```php
-use WowApi\Auth\WowOAuth;
 use WowApi\Exceptions\OAuthException;
 use WowApi\Util\Helper;
 
 $oauth = new WowOAuth('your mashery api key', 'your secret key', 'https://example.com/return.php');
+```
+
+If the authentication process was successful, it will redirect the user back to your application with the URL 'https://example.com/return.php?code={code}'.
+
+```php
+
 ```
