@@ -9,5 +9,5 @@ In order to utilize OAuth with the WoW SDK, you will need to provide three diffe
 ```php
 use WowApi\Auth\WowOAuth;
 
-$oauth = new WowOAuth('your mashery api key', 'your secret key', 'https://yoururl.com/returnurl.php');
+$oauth = new WowOAuth('your mashery api key', 'your secret key', 'https://example.com/return.php');
 ```
