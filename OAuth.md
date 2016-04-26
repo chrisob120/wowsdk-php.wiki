@@ -17,12 +17,7 @@ $oauth = new WowOAuth('your mashery api key', 'your secret key', 'https://exampl
 If the authentication process was successful, it will redirect the user back to your return URL with a code appended to the end of it. This code will allow the the application to then receive the OAuth token.
 
 ```php
-try {
-    $response = $oauth->getAccessToken($_GET['code']);
-    Helper::print_rci($response);
-} catch (OAuthException $ex) {
-    echo $ex->getError();
-}
+$response = $oauth->getAccessToken($_GET['code']);
 ```
 
 For a full OAuth example, check out the [Examples](https://github.com/chrisob120/wowsdk-php/wiki/Examples) page.
